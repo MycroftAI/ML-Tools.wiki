@@ -18,3 +18,12 @@ Scholarly Articles:
 Books:  
 
 
+Groups, organizations, and Newsletter sources:
+
+[OpenML](http://www.openml.org)  
+
+[Distill](http://distill.pub/)  
+
+
+
+
