@@ -1,0 +1,20 @@
+# ML Reading & Research List
+
+This is just a list of good articles and books that are a good resource to Mycroft-related development.  
+
+
+
+
+Scholarly Articles:  
+[DeepText Article](https://code.facebook.com/posts/181565595577955/introducing-deeptext-facebook-s-text-understanding-engine/)  
+
+[Text Understanding from Scratch (original publication from above)](https://arxiv.org/pdf/1502.01710.pdf)  
+
+
+
+
+
+
+Books:  
+
+
