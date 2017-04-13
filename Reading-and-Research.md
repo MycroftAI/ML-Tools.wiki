@@ -26,4 +26,6 @@ Groups, organizations, and Newsletter sources:
 
 
 
+Blogs:  
 
+[CNN and Text classification](http://www.wildml.com/2015/11/understanding-convolutional-neural-networks-for-nlp/)
