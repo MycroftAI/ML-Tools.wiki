@@ -10,6 +10,8 @@ Scholarly Articles:
 
 [Text Understanding from Scratch (original publication from above)](https://arxiv.org/pdf/1502.01710.pdf)  
 
+[Efficient Estimation of Word Representations in
+Vector Space](https://arxiv.org/pdf/1301.3781.pdf)
 
 
 
