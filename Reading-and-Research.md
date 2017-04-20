@@ -2,7 +2,8 @@
 
 This is just a list of good articles and books that are a good resource to Mycroft-related development.  
 
-
+Helpful guides on Learning ML:  
+http://course.fast.ai/index.html  
 
 
 Scholarly Articles:  
