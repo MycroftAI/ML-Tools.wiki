@@ -1,7 +1,7 @@
 # ML Proposed Roadmap
 
 
-* Adapt Intent Alternative based on CNN  
+* Adapt Intent Alternative based on CNN (word2vec + genism)
 * 
 *
 *
