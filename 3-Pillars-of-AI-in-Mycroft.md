@@ -1,1 +1,1 @@
-![Pillars of AI](../misc/3PillarsofAIinMycroft.jpg)
+![Pillars of AI](../misc/3PillarsofAIinMycroft.png)
