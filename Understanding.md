@@ -1,7 +1,7 @@
 ## Semantic Processing
 * Trained intent parsing  
-     -Individual Skills  
-     -Skill clusters  
+     - Individual Skills  
+     - Skill clusters  
 * Context
 * Dictation capability
 * Semantic clustering
